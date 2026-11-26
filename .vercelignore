@@ -1,0 +1,9 @@
+.DS_Store
+.git/
+.vercel/
+reference/
+qa-screenshots/
+CONTENT_PLAN.md
+DESIGN_SYSTEM.md
+QA_CHECKLIST.md
+STRUCTURE_MAP.md

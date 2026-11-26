@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Current Openings — Human Archive Student Program</title>
+  <meta name="description" content="Explore Human Archive student workshops, campus hackathons, and engineering internships across India.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/styles/cursor.css">
+  <link rel="stylesheet" href="/styles/main.css?v=25">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="ha-header">
+    <div class="ha-header-inner">
+      <a class="ha-logo" href="/index.html" aria-label="Human Archive — Student Program">
+        <span class="ha-logo-mark" aria-hidden="true"></span>
+        <span>Human Archive</span>
+      </a>
+
+      <nav class="ha-nav" id="ha-nav" aria-label="Primary">
+        <a class="ha-nav-link" href="/index.html#program">Program</a>
+        <a class="ha-nav-link is-active" href="/openings/" aria-current="page">Opportunities</a>
+        <a class="ha-nav-link" href="/blog/">Blog</a>
+        <a class="ha-nav-link" href="#openings-faq">FAQ</a>
+        <a class="ha-nav-link" href="/community/">Join the Community</a>
+        <a class="ha-btn ha-btn--primary ha-btn--sm" data-primary-cta href="/openings/">Register for Programmes</a>
+      </nav>
+
+      <button class="ha-menu-toggle" id="ha-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="ha-nav">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Page Hero -->
+    <header class="hero hero--subpage">
+      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Human Archive · Student Opportunities</p>
+      <h1 class="hero-title">All Current Openings</h1>
+      <div class="hero-sub-row">
+        <p class="hero-sub">Find your place at Human Archive.</p>
+      </div>
+    </header>
+
+    <!-- 1b. How We Hire Intro & 3 Routes -->
+    <section id="how-we-hire" class="ha-hire-banner" aria-labelledby="how-we-hire-label">
+      <div class="ha-hire-banner-head">
+        <h2 id="how-we-hire-label">How we hire</h2>
+        <span class="index-count">03 routes</span>
+      </div>
+      <div class="ha-hire-banner-body">
+        <p class="ha-hire-banner-copy">Three routes into Human Archive: workshops, competitions, or applying directly through the job portal, open now.</p>
+      </div>
+      <div id="how-we-hire-drawer" class="ha-hire-drawer">
+        <div id="how-we-hire-root"></div>
+      </div>
+    </section>
+
+    <!-- 2. Sticky TabBar (Workshops & Competitions | Internships | Get Alerts) -->
+    <nav class="ha-tabbar" id="openings-tabbar" aria-label="Opening categories">
+      <a class="ha-tab is-active" href="#workshops-competitions" data-tab="workshops-competitions">
+        <span>Workshops &amp; Competitions</span>
+        <span class="ha-tab-count" id="count-workshops-competitions">00</span>
+      </a>
+      <a class="ha-tab" href="#internships" data-tab="internships">
+        <span>Internships</span>
+        <span class="ha-tab-count" id="count-internships">00</span>
+      </a>
+      <button type="button" class="ha-btn ha-btn--primary ha-btn--sm ha-btn--with-circle ha-tabbar-alert-btn" id="ha-alerts-toggle" aria-expanded="false" aria-controls="ha-alerts-drawer">
+        <span>Get Alerts</span>
+        <span class="ha-btn-circle" aria-hidden="true">
+          <svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 2.5L8 6l-3.5 3.5" />
+          </svg>
+        </span>
+      </button>
+    </nav>
+
+    <!-- Collapsible Alerts Drawer (opened from Get Alerts tab) -->
+    <div class="ha-alerts-drawer ha-alerts-drawer--inline" id="ha-alerts-drawer" hidden>
+      <form class="ha-alerts-form" id="ha-alerts-form" novalidate>
+        <label class="sr-only" for="ha-alerts-email">Email address for opening alerts</label>
+        <input id="ha-alerts-email" name="email" type="email" placeholder="you@college.edu" autocomplete="email" required>
+        <button type="submit" class="ha-btn ha-btn--primary ha-btn--sm">Notify me by mail</button>
+        <span class="ha-alerts-divider" aria-hidden="true">or</span>
+        <a class="ha-btn ha-btn--secondary ha-btn--sm" data-discord-link href="https://discord.gg/GAseGu6pv" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+          <span>Get Discord Alerts ↗</span>
+        </a>
+      </form>
+      <p class="ha-alerts-status" id="ha-alerts-status" role="status" aria-live="polite" hidden></p>
+    </div>
+
+    <!-- 3a. Combined Workshops & Competitions Section -->
+    <div id="workshops-competitions" class="ha-openings-section">
+      <section id="workshops" aria-labelledby="workshops-label">
+        <div class="section-head">
+          <h2 id="workshops-label">Workshops</h2>
+          <span class="index-count" id="section-count-workshops">00 entries</span>
+        </div>
+        <div class="ha-opening-grid" id="grid-workshops"></div>
+      </section>
+
+      <section id="hackathons" class="ha-openings-subsection" aria-labelledby="hackathons-label">
+        <div class="section-head">
+          <h2 id="hackathons-label">Competitions &amp; Hackathons</h2>
+          <span class="index-count" id="section-count-hackathons">00 entries</span>
+        </div>
+        <div class="ha-opening-grid" id="grid-hackathons"></div>
+      </section>
+    </div>
+
+    <!-- 3c. Internships -->
+    <section id="internships" class="ha-openings-section" aria-labelledby="internships-label">
+      <div class="section-head">
+        <h2 id="internships-label">Internships</h2>
+        <span class="index-count" id="section-count-internships">00 entries</span>
+      </div>
+      <div class="ha-opening-grid" id="grid-internships"></div>
+    </section>
+
+    <!-- FAQ Section (Workshops, Milestones, Competitions, Internships) -->
+    <section id="openings-faq" class="ha-openings-section" aria-labelledby="openings-faq-label">
+      <div class="section-head">
+        <h2 id="openings-faq-label">Frequently asked questions</h2>
+        <span class="index-count" id="faq-count">00 entries</span>
+      </div>
+      <div id="faq-root" data-faq-mode="categories" data-faq-categories="Workshops and Certificates|Milestones and Graduation Project|Competitions and Hackathons|Internships and Hiring"></div>
+    </section>
+
+    <!-- Not ready to apply? Join the community banner -->
+    <section class="ha-community-strip ha-community-strip--openings" aria-labelledby="openings-community-heading">
+      <div class="ha-community-strip-copy">
+        <p class="eyebrow">Community</p>
+        <h2 id="openings-community-heading">Not ready to apply? Join the community</h2>
+        <p>Start in our Discord—attend workshops, build with peers, and hear about new openings first.</p>
+      </div>
+      <div class="ha-community-strip-actions">
+        <a class="ha-btn ha-btn--primary ha-btn--sm" data-discord-link href="https://discord.gg/GAseGu6pv" target="_blank" rel="noopener noreferrer" aria-label="Join our Discord (opens in a new tab)">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+          <span>Join our Discord</span> <span class="ha-btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="ha-btn ha-btn--secondary ha-btn--sm" href="/community/">Learn more</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="ha-footer">
+    <div class="ha-footer-inner">
+      <p class="ha-footer-links">
+        <a href="https://www.humanarchive.ai/privacy.html">Privacy</a> &middot;
+        <a href="https://www.humanarchive.ai/terms.html">Terms</a> &middot;
+        <a href="https://www.humanarchive.ai/rules.html">Rules</a> &middot;
+        <a href="https://www.humanarchive.ai/voice-rules.html">Voice Rules</a> &middot;
+        <a href="https://www.humanarchive.ai/help.html">Help</a> &middot;
+        <a href="https://x.com/babugi28">x.com</a> &middot;
+        <a href="mailto:team@humanarchive.ai">team@humanarchive.ai</a>
+      </p>
+      <p class="ha-footer-copy">&copy; 2026 Human Archive</p>
+    </div>
+  </footer>
+
+  <script src="/scripts/hero-blocks.js"></script>
+  <script src="/scripts/main.js?v=16"></script>
+  <script src="/scripts/openings.js?v=7"></script>
+  <script src="/scripts/faqs.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Human Archive</title>
+  <meta name="description" content="Human Archive blog: research releases, datasets, and benchmarks for Physical AI.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+
+  <!-- Design Tokens & Styles -->
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/styles/cursor.css">
+  <link rel="stylesheet" href="/styles/main.css?v=14">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="ha-header">
+    <div class="ha-header-inner">
+      <a class="ha-logo" href="/index.html" aria-label="Human Archive — Student Programme">
+        <span class="ha-logo-mark" aria-hidden="true"></span>
+        <span>Human Archive</span>
+      </a>
+
+      <nav class="ha-nav" id="ha-nav" aria-label="Primary">
+        <a class="ha-nav-link" href="/index.html#program">Program</a>
+        <a class="ha-nav-link" href="/openings/">Opportunities</a>
+        <a class="ha-nav-link is-active" href="/blog/" aria-current="page">Blog</a>
+        <a class="ha-nav-link" href="/openings/#openings-faq">FAQ</a>
+        <a class="ha-nav-link" href="/community/">Join the Community</a>
+        <a class="ha-btn ha-btn--primary ha-btn--sm" data-primary-cta href="/openings/">Register for Programmes</a>
+      </nav>
+
+      <button class="ha-menu-toggle" id="ha-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="ha-nav">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <header class="hero hero--subpage">
+      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Human Archive · Research &amp; Engineering</p>
+      <h1 class="hero-title">Blog</h1>
+      <p class="hero-sub">Releases, datasets, and robotics benchmarks from Human Archive.</p>
+    </header>
+
+    <!-- Ruled Blog Ledger (Human Archive Index) -->
+    <section class="ha-blog-section ha-reveal" aria-labelledby="blog-index-label">
+      <div class="section-head">
+        <h2 id="blog-index-label">Blog</h2>
+        <span class="index-count" id="blog-count">06 entries</span>
+      </div>
+      <div class="blog-list" id="blog-list"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="ha-footer">
+    <div class="ha-footer-inner">
+      <p class="ha-footer-links">
+        <a href="https://www.humanarchive.ai/privacy.html">Privacy</a> &middot;
+        <a href="https://www.humanarchive.ai/terms.html">Terms</a> &middot;
+        <a href="https://www.humanarchive.ai/rules.html">Rules</a> &middot;
+        <a href="https://www.humanarchive.ai/voice-rules.html">Voice Rules</a> &middot;
+        <a href="https://www.humanarchive.ai/help.html">Help</a> &middot;
+        <a href="https://x.com/babugi28">x.com</a> &middot;
+        <a href="mailto:team@humanarchive.ai">team@humanarchive.ai</a>
+      </p>
+      <p class="ha-footer-copy">&copy; 2026 Human Archive</p>
+    </div>
+  </footer>
+
+  <script src="/scripts/main.js?v=13"></script>
+  <script src="/scripts/blog.js?v=1"></script>
+</body>
+</html>

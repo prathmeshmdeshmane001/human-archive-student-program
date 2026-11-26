@@ -1,0 +1,98 @@
+{
+  "_schema": {
+    "description": "Single source of truth for Human Archive's How We Hire pipeline tracks and evaluation criteria. Edit stages here with no component changes.",
+    "fields": {
+      "intro": "Short intro line above the two tracks",
+      "workshopTrack": "Array of { title, description }",
+      "competitionTrack": "Array of { title, description }",
+      "competitionNote": "Clarifying note rendered under Track 2",
+      "evaluationCriteria": "Array of { title, description }",
+      "campusChapters": "Object { label, tagline, steps: [{ num, tag, title, description }] }"
+    }
+  },
+  "campusChapters": {
+    "label": "Campus chapters",
+    "tagline": "identify · build · scale",
+    "steps": [
+      {
+        "num": "01",
+        "tag": "IDENTIFY",
+        "title": "Identify",
+        "description": "We spot the most driven student builders and the clubs behind them, across robotics, AI and engineering."
+      },
+      {
+        "num": "02",
+        "tag": "BUILD",
+        "title": "Build",
+        "description": "Workshops, competitions and hackathons turn interest into skill, with a Discord community to keep the momentum going."
+      },
+      {
+        "num": "03",
+        "tag": "SCALE",
+        "title": "Scale",
+        "description": "Campus leads grow each community into a lasting chapter, connected with others across cities."
+      }
+    ]
+  },
+  "intro": "Three routes into Human Archive: workshops, competitions, or applying directly through the job portal, open now.",
+  "workshopTrack": [
+    {
+      "title": "1. Attend & certify",
+      "description": "Complete a workshop and earn your certificate."
+    },
+    {
+      "title": "2. Ship milestones",
+      "description": "Finish post-workshop tasks and a graduation project."
+    },
+    {
+      "title": "3. Earn an offer",
+      "description": "Top builders are reviewed for internship offers."
+    }
+  ],
+  "competitionTrack": [
+    {
+      "title": "1. Compete",
+      "description": "Join a Human Archive competition or hackathon."
+    },
+    {
+      "title": "2. Build & submit",
+      "description": "Ship a working prototype for review."
+    },
+    {
+      "title": "3. Fast-track",
+      "description": "Winners fast-track straight to internship interviews."
+    }
+  ],
+  "directInternshipTrack": [
+    {
+      "title": "1. Check live roles",
+      "description": "Browse open internship roles available here now."
+    },
+    {
+      "title": "2. Apply with work",
+      "description": "Share code, hardware builds, or technical projects."
+    },
+    {
+      "title": "3. Interview",
+      "description": "Shortlisted applicants meet the engineering team."
+    }
+  ],
+  "evaluationCriteria": [
+    {
+      "title": "Quality of work",
+      "description": "Clean code, working prototypes, and reproducible results."
+    },
+    {
+      "title": "Consistency across milestones",
+      "description": "Steady follow-through from workshop exercises to final submission."
+    },
+    {
+      "title": "Problem-solving",
+      "description": "How you debug edge cases, reason about trade-offs, and handle real-world constraints."
+    },
+    {
+      "title": "Learning speed",
+      "description": "How quickly you pick up new tools, incorporate feedback, and ship."
+    }
+  ]
+}

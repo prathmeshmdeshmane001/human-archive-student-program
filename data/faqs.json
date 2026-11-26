@@ -1,0 +1,217 @@
+{
+  "_schema": {
+    "description": "Single source of truth for all Human Archive Student Programme FAQs.",
+    "itemFields": {
+      "question": "FAQ question string",
+      "answer": "Short, plain-language answer in Human Archive's tone",
+      "category": "Category name (one of the 8 pipeline categories)",
+      "isLanding": "Boolean; true for items marked (L) shown on the landing page (6 to 8 items)"
+    }
+  },
+  "faqs": [
+    {
+      "category": "About the Programme",
+      "isLanding": true,
+      "question": "What is the Human Archive Student Programme?",
+      "answer": "A network of workshops, competitions and internships that helps ambitious students build real skills and a path into Human Archive."
+    },
+    {
+      "category": "About the Programme",
+      "isLanding": false,
+      "question": "Who can register?",
+      "answer": "Students from any college and discipline can join. Some workshops need prior experience, listed on each workshop page."
+    },
+    {
+      "category": "About the Programme",
+      "isLanding": false,
+      "question": "Do I need to be part of a club to take part?",
+      "answer": "No. Clubs, societies, faculty and placement cells can bring us to campus, but you can register as an individual."
+    },
+    {
+      "category": "About the Programme",
+      "isLanding": false,
+      "question": "What does \"Register for Programmes\" mean?",
+      "answer": "It takes you to all current openings: workshops, competitions and internships. Pick one and register from its page."
+    },
+    {
+      "category": "About the Programme",
+      "isLanding": true,
+      "question": "How do I apply?",
+      "answer": "Click \"Register for Programmes\" and pick a workshop, competition or internship. Each page has its own registration or application button. Workshops and competitions use a short registration form. Internships use the application link on the listing."
+    },
+    {
+      "category": "Workshops and Certificates",
+      "isLanding": true,
+      "question": "How do the workshops work?",
+      "answer": "Each workshop is hands-on and runs for a set duration, on campus or online. The details, outline and prerequisites are on each workshop page."
+    },
+    {
+      "category": "Workshops and Certificates",
+      "isLanding": true,
+      "question": "Do I get a certificate?",
+      "answer": "Yes. Everyone who completes a workshop receives a Certificate of completion from Human Archive."
+    },
+    {
+      "category": "Workshops and Certificates",
+      "isLanding": false,
+      "question": "Is the certificate from a university?",
+      "answer": "No. It is issued by Human Archive. Universities are not certifying bodies for it."
+    },
+    {
+      "category": "Workshops and Certificates",
+      "isLanding": false,
+      "question": "How much do workshops cost?",
+      "answer": "Varies by workshop. Pricing appears on each workshop page."
+    },
+    {
+      "category": "Workshops and Certificates",
+      "isLanding": false,
+      "question": "Can I bring a workshop to my campus?",
+      "answer": "Yes. Clubs, faculty and placement cells can use the \"Host a workshop\" form. We review each request and get back to you."
+    },
+    {
+      "category": "Milestones and Graduation Project",
+      "isLanding": false,
+      "question": "What happens after I finish a workshop?",
+      "answer": "You get a few milestones: structured tasks that build on the workshop. You submit each one for review."
+    },
+    {
+      "category": "Milestones and Graduation Project",
+      "isLanding": false,
+      "question": "What is the graduation project?",
+      "answer": "A final project where you apply what you learned to a real problem. The Human Archive team reviews every submission."
+    },
+    {
+      "category": "Milestones and Graduation Project",
+      "isLanding": false,
+      "question": "Is the graduation project compulsory?",
+      "answer": "It is required for being considered for internships, but not for your certificate."
+    },
+    {
+      "category": "Milestones and Graduation Project",
+      "isLanding": false,
+      "question": "How are projects evaluated?",
+      "answer": "We look at quality of work, consistency across milestones, problem-solving and learning speed."
+    },
+    {
+      "category": "Milestones and Graduation Project",
+      "isLanding": false,
+      "question": "Can I work in a team?",
+      "answer": "Individual or small teams depending on the track"
+    },
+    {
+      "category": "Internships and Hiring",
+      "isLanding": true,
+      "question": "How do I get an internship at Human Archive?",
+      "answer": "There are two routes. Complete a workshop, its milestones and the graduation project, and top performers are considered for internship offers. Or win a Human Archive-run competition and be fast-tracked to internship opportunities. You can also apply directly to any open internship listing."
+    },
+    {
+      "category": "Internships and Hiring",
+      "isLanding": true,
+      "question": "What is the recruitment process and timeframe?",
+      "answer": "There are three steps. 1) Take part: attend a workshop or join a competition. 2) Prove your work: complete the milestones and graduation project, or build and submit a hackathon solution. 3) Get considered: the Human Archive team reviews submissions, and top performers are considered for internship offers or fast-tracked to internship opportunities. Direct applications to open internship listings follow the process on each listing."
+    },
+    {
+      "category": "Internships and Hiring",
+      "isLanding": false,
+      "question": "Is an internship guaranteed after a workshop?",
+      "answer": "No. Offers depend on performance and on openings at the time."
+    },
+    {
+      "category": "Internships and Hiring",
+      "isLanding": false,
+      "question": "Where are the internships based, and are they paid?",
+      "answer": "The current internship is in Bengaluru, India. Compensation details are on each listing."
+    },
+    {
+      "category": "Internships and Hiring",
+      "isLanding": false,
+      "question": "How long are the internships?",
+      "answer": "Durations are flexible. The current listing says 3 to 12 months."
+    },
+    {
+      "category": "Internships and Hiring",
+      "isLanding": false,
+      "question": "Can first-year or final-year students apply?",
+      "answer": "Eligible years are listed on each internship page."
+    },
+    {
+      "category": "Competitions and Hackathons",
+      "isLanding": false,
+      "question": "How do competitions work?",
+      "answer": "Join, build, submit and get judged by the Human Archive team and partners. Winners are fast-tracked to internship opportunities."
+    },
+    {
+      "category": "Competitions and Hackathons",
+      "isLanding": false,
+      "question": "Who organises the hackathon?",
+      "answer": "Human Archive runs the hackathon."
+    },
+    {
+      "category": "Competitions and Hackathons",
+      "isLanding": false,
+      "question": "Do hackathon winners get internships?",
+      "answer": "Winners of Human Archive competitions are fast-tracked to internship opportunities. This is not an automatic offer, and the final decision depends on performance and openings at the time."
+    },
+    {
+      "category": "Community and Discord",
+      "isLanding": true,
+      "question": "What is the Human Archive community?",
+      "answer": "A Discord server for student builders: announcements, workshop help, project feedback, openings and campus chapters."
+    },
+    {
+      "category": "Community and Discord",
+      "isLanding": false,
+      "question": "Is the community free to join?",
+      "answer": "Yes."
+    },
+    {
+      "category": "Community and Discord",
+      "isLanding": false,
+      "question": "Do I have to join the community to register for a workshop?",
+      "answer": "Optional. We recommend it for updates and milestone support."
+    },
+    {
+      "category": "Community and Discord",
+      "isLanding": false,
+      "question": "Does being active in the community help my chances?",
+      "answer": "It helps you learn and meet peers. Selection is based on your work, not chat activity."
+    },
+    {
+      "category": "Campuses, Clubs and Faculty",
+      "isLanding": true,
+      "question": "Will Human Archive visit my campus?",
+      "answer": "We run workshops on campus together with student clubs, societies, faculty and placement cells. If you would like us to come to your college, send a request through the \"Host a workshop\" form and we will review it. We cannot visit every campus right away, so we start with active communities and the strongest requests."
+    },
+    {
+      "category": "Campuses, Clubs and Faculty",
+      "isLanding": false,
+      "question": "How can my club or society collaborate with Human Archive?",
+      "answer": "Use the \"Host a workshop\" form. We work with clubs in related domains, faculty members and placement cells to run workshops on campus."
+    },
+    {
+      "category": "Campuses, Clubs and Faculty",
+      "isLanding": false,
+      "question": "What does a campus need to host a workshop?",
+      "answer": "A campus venue/lab, reliable internet, and an active group of participating students."
+    },
+    {
+      "category": "Campuses, Clubs and Faculty",
+      "isLanding": false,
+      "question": "Can we become a campus chapter?",
+      "answer": "Active clubs may be invited as the community grows."
+    },
+    {
+      "category": "Data and Privacy",
+      "isLanding": false,
+      "question": "What happens to the information I submit?",
+      "answer": "It is used only to manage your registration and contact you about the programme. See our privacy policy at humanarchive.ai/privacy.html."
+    },
+    {
+      "category": "Data and Privacy",
+      "isLanding": false,
+      "question": "Will my project work be shared?",
+      "answer": "Ownership and usage terms are shared clearly before project submission."
+    }
+  ]
+}

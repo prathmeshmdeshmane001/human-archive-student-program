@@ -1,0 +1,35 @@
+{
+  "_schema": {
+    "description": "Data source for the Teams carousel on the Student Programme page. Set imageSrc to a photo path to replace neutral placeholders.",
+    "fields": {
+      "heading": "Section heading",
+      "intro": "Short intro paragraph below heading",
+      "teams": "Array of { id, tag, title, description, imageSrc, imageAlt }"
+    }
+  },
+  "heading": "Teams",
+  "intro": "Our student programs span technical and business roles. Whether you are building models, designing hardware or running operations, you will work on real problems that help robots learn from the physical world.",
+  "teams": [
+    {
+      "id": "TEAM-01",
+      "tag": "R&D",
+      "glyph": "rnd",
+      "title": "Research & Development",
+      "description": "Turn raw sensor data into the datasets that teach robots how humans move and work. You will work on multimodal learning, data quality and evaluation, alongside engineers who build and ship real systems."
+    },
+    {
+      "id": "TEAM-02",
+      "tag": "HARDWARE",
+      "glyph": "arm",
+      "title": "Hardware",
+      "description": "Design, build and test the devices that capture the physical world. From wearable rigs to depth, motion and tactile sensing, you will see ideas move from prototype to the field."
+    },
+    {
+      "id": "TEAM-03",
+      "tag": "STRATEGY & OPS",
+      "glyph": "ops",
+      "title": "Business Strategy & Operations",
+      "description": "Help a deep-tech company grow. You will work on partnerships, programme design, quality processes and expansion, and learn how a data infrastructure business runs day to day."
+    }
+  ]
+}

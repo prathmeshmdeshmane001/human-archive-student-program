@@ -1,0 +1,28 @@
+/* Site-wide cursor (UMI-style handheld gripper) and red text selection.
+   Imported by nav.css; linked directly by self-contained pages. */
+:root {
+  --cur-default: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cg transform=%22rotate(-45 5 5) translate(-7 3)%22%3E%3Cg fill=%22%23fff%22 stroke=%22%23fff%22 stroke-width=%222.4%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4.6 10.4 L8.6 10.4 L9.8 1.6 L8.4 1.2 Z%22/%3E%3Cpath d=%22M19.4 10.4 L15.4 10.4 L14.2 1.6 L15.6 1.2 Z%22/%3E%3Crect x=%224%22 y=%2210%22 width=%2216%22 height=%224.6%22 rx=%221.2%22/%3E%3Cpath d=%22M9.8 14.4 H14.2 L14.8 22 H9.2 Z%22/%3E%3Cpath d=%22M14.2 15.2 h2.2 a1 1 0 0 1 1 1 v0.6 h-3.2 Z%22/%3E%3C/g%3E%3Cg fill=%22%23111%22 stroke=%22%23111%22 stroke-width=%22.4%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4.6 10.4 L8.6 10.4 L9.8 1.6 L8.4 1.2 Z%22/%3E%3Cpath d=%22M19.4 10.4 L15.4 10.4 L14.2 1.6 L15.6 1.2 Z%22/%3E%3Crect x=%224%22 y=%2210%22 width=%2216%22 height=%224.6%22 rx=%221.2%22/%3E%3Cpath d=%22M9.8 14.4 H14.2 L14.8 22 H9.2 Z%22/%3E%3Cpath d=%22M14.2 15.2 h2.2 a1 1 0 0 1 1 1 v0.6 h-3.2 Z%22/%3E%3C/g%3E%3Ccircle cx=%2212%22 cy=%2212.3%22 r=%221.35%22 fill=%22%23fff%22/%3E%3C/g%3E%3C/svg%3E") 5 5, url("../assets/cursor/grip.png") 5 5, auto;
+  --cur-pointer: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cg transform=%22rotate(-45 5 5) translate(-7 3)%22%3E%3Cg fill=%22%23fff%22 stroke=%22%23fff%22 stroke-width=%222.4%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M5.6 10.4 L9.4 10.4 L11.5 1.6 L10.4 1.4 Z%22/%3E%3Cpath d=%22M18.4 10.4 L14.6 10.4 L12.5 1.6 L13.6 1.4 Z%22/%3E%3Crect x=%224%22 y=%2210%22 width=%2216%22 height=%224.6%22 rx=%221.2%22/%3E%3Cpath d=%22M9.8 14.4 H14.2 L14.8 22 H9.2 Z%22/%3E%3Cpath d=%22M14.2 15.2 h2.2 a1 1 0 0 1 1 1 v0.6 h-3.2 Z%22/%3E%3C/g%3E%3Cg fill=%22%23c2412d%22 stroke=%22%23c2412d%22 stroke-width=%22.4%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M5.6 10.4 L9.4 10.4 L11.5 1.6 L10.4 1.4 Z%22/%3E%3Cpath d=%22M18.4 10.4 L14.6 10.4 L12.5 1.6 L13.6 1.4 Z%22/%3E%3Crect x=%224%22 y=%2210%22 width=%2216%22 height=%224.6%22 rx=%221.2%22/%3E%3Cpath d=%22M9.8 14.4 H14.2 L14.8 22 H9.2 Z%22/%3E%3Cpath d=%22M14.2 15.2 h2.2 a1 1 0 0 1 1 1 v0.6 h-3.2 Z%22/%3E%3C/g%3E%3Ccircle cx=%2212%22 cy=%2212.3%22 r=%221.35%22 fill=%22%23fff%22/%3E%3C/g%3E%3C/svg%3E") 5 5, url("../assets/cursor/grip-red.png") 5 5, pointer;
+}
+
+html, body { cursor: var(--cur-default); }
+
+/* anything clickable: gripper closes and turns red */
+:where(a[href], button, [role="button"], summary, label[for], select, input[type="checkbox"], input[type="radio"], input[type="submit"], input[type="button"],
+  .ha-menu-toggle, .product-row, .ops-pin, .ops-label, .ops-legend button, .verb, .tab, .replay, .copy, .sound,
+  .ops-map[style*="pointer"],
+  .vgrid figure, .btn, a.link, .tab, .replay, .copy, .refdd summary, [onclick], [data-href]) { cursor: var(--cur-pointer) !important; }
+
+/* drag-to-rotate (HAPTIC globe): open gripper, closes and turns red while dragging */
+:where(.globe) { cursor: var(--cur-default) !important; }
+:where(.globe:active) { cursor: var(--cur-pointer) !important; }
+
+/* elements that had forced the system arrow */
+:where(.mixlist li) { cursor: var(--cur-default) !important; }
+
+/* text fields: red gripper on hover (the blinking caret still shows while typing) */
+:where(input:not([type]), input[type="text"], input[type="email"], input[type="search"], input[type="tel"], input[type="url"], input[type="number"], input[type="password"], textarea, [contenteditable="true"]) { cursor: var(--cur-pointer) !important; }
+
+/* click-and-drag highlight */
+::selection { background: #c2412d; color: #fff; }
+::-moz-selection { background: #c2412d; color: #fff; }

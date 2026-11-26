@@ -1,0 +1,61 @@
+/* Human Archive — Reusable Design Tokens
+   Extracted from /reference/human-archive/ (site-v2.css, nav.css, home-sections.css). */
+
+:root {
+  /* Colors */
+  --ha-paper: #f5f5f2;
+  --ha-card: #fcfcfa;
+  --ha-ink: #111111;
+  --ha-ink-2: rgba(17, 17, 17, 0.64);
+  --ha-ink-3: rgba(17, 17, 17, 0.44);
+  --ha-rule: rgba(17, 17, 17, 0.14);
+  --ha-rule-subtle: rgba(0, 0, 0, 0.08);
+  --ha-rule-strong: rgba(17, 17, 17, 0.28);
+  --ha-rule-hover: rgba(17, 17, 17, 0.50);
+  --ha-wash: rgba(17, 17, 17, 0.03);
+  --ha-accent: #c2412d;
+  --ha-on-accent: #ffffff;
+  --ha-grid-line: rgba(0, 0, 0, 0.035);
+
+  /* Typography */
+  --ha-sans: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --ha-mono: "JetBrains Mono", Menlo, Consolas, monospace;
+
+  /* Type Sizes */
+  --ha-text-xs: 11px;
+  --ha-text-sm: 12px;
+  --ha-text-nav: 14px;
+  --ha-text-btn: 15px;
+  --ha-text-base: 16px;
+  --ha-text-role: 18px;
+  --ha-text-lede: 20px;
+  --ha-text-h3: 21px;
+  --ha-text-sub: clamp(22px, 2.5vw, 32px);
+  --ha-text-stat: clamp(26px, 3vw, 38px);
+  --ha-text-page-title: clamp(34px, 5vw, 60px);
+  --ha-text-hero: clamp(34px, 5.6vw, 72px);
+  --ha-text-wordmark: clamp(46px, 8.4vw, 104px);
+
+  /* Layout & Spacing */
+  --ha-shell: 1120px;
+  --ha-measure: 640px;
+  --ha-gutter: max(20px, env(safe-area-inset-left, 0px));
+  --ha-header-h: 76px;
+  --ha-header-h-mobile: 64px;
+  --ha-hero-pt: clamp(56px, 10vw, 128px);
+  --ha-section-mt: clamp(56px, 8vw, 104px);
+
+  /* Shapes & Shadows */
+  --ha-radius-none: 0px;
+  --ha-radius-card: 8px;
+  --ha-radius-pill: 999px;
+  --ha-shadow-focus: 0 1px 0 0 var(--ha-accent);
+  --ha-shadow-card: 0 10px 30px -12px rgba(0, 0, 0, 0.25);
+
+  /* Motion */
+  --ha-ease: ease;
+  --ha-ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ha-dur-fast: 0.15s;
+  --ha-dur-base: 0.2s;
+  --ha-dur-sweep: 0.55s;
+}

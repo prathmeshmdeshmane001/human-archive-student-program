@@ -1,0 +1,407 @@
+{
+  "_schema": {
+    "description": "Single source of truth for all Human Archive Student Program openings. Add entries to workshops, hackathons, or internships—no component changes required.",
+    "configFields": {
+      "curriculumCredit": "Global attribution line shown on all workshop cards and detail pages."
+    },
+    "entryFields": {
+      "slug": "URL-safe unique identifier (used in /openings/detail.html?slug=<slug>)",
+      "type": "Workshop | Hackathon | Internship",
+      "title": "Display title (mark working titles with To be announced)",
+      "summary": "One-line card summary in Human Archive's tone",
+      "metaChips": "Array of 3 short strings",
+      "isExternal": "Boolean; true for external community-listed events",
+      "organizer": "Optional string (e.g. 'Human Archive')",
+      "externalNotice": "Optional string notice for external events",
+      "externalUrl": "Optional URL for external registration",
+      "registrationDeadline": "Optional ISO-8601 deadline string for computed status",
+      "contributors": "Optional array of To be announced contributor strings (hidden when empty)",
+      "location": "Optional string (e.g. 'Bengaluru, India')",
+      "workMode": "Optional string (onsite | hybrid | remote)",
+      "employmentTypes": "Optional array of strings (e.g. ['Internship'])",
+      "durationRange": "Optional string (e.g. '3 to 12 months')",
+      "postedDate": "Optional ISO-8601 date string",
+      "expiryDate": "Optional ISO-8601 deadline string",
+      "compensation": "Optional string (hidden when empty)",
+      "aboutCompany": "Optional string",
+      "opportunitySummary": "Optional string (paragraphs separated by \\n\\n)",
+      "projectAreas": "Optional array of { title, description }",
+      "candidateProfile": "Optional { eligibleYears[], preferredBackgrounds[], preferredSkills }",
+      "requirements": "Optional array of strings",
+      "howToApply": "Optional { steps[], applyUrl, deadlineNote }",
+      "perks": "Optional array of strings (hidden when empty)",
+      "detail": {
+        "about": "String paragraph",
+        "prizePool": "Optional string",
+        "learningObjectives": "Optional array of strings",
+        "topicsCovered": "Optional string paragraph",
+        "outline": "Optional array of { title, duration, description }",
+        "timeline": "Optional array of { title, duration, description }",
+        "tracks": "Optional array of strings",
+        "submissionRequirements": "Optional array of strings",
+        "eligibility": "Optional array of strings",
+        "courseDetails": {
+          "duration": "Optional string",
+          "teamSize": "Optional string",
+          "eligibilitySummary": "Optional string",
+          "mode": "Optional string",
+          "deadlineLabel": "Optional string",
+          "level": "Optional string",
+          "subject": "Optional string",
+          "language": "Optional string",
+          "format": "Optional string",
+          "dateVenue": "Optional string",
+          "price": "Optional string",
+          "priceHref": "Optional string",
+          "contact": "Optional string"
+        },
+        "prerequisites": "Optional string",
+        "tools": "Optional string",
+        "certificate": "Optional string",
+        "registerLabel": "CTA button label",
+        "registerHref": "URL or #apply"
+      }
+    }
+  },
+  "config": {
+    "primaryCtaLabel": "Register for Programmes",
+    "primaryCtaHref": "/openings/",
+    "curriculumCredit": "Curriculum structured by researchers from UC Berkeley and Stanford",
+    "discordInviteUrl": "https://discord.gg/GAseGu6pv"
+  },
+  "workshops": [
+    {
+      "slug": "multimodal-ai-sensor-fusion-agents",
+      "type": "Workshop",
+      "title": "Multimodal AI: From Sensor Fusion to Agentic Systems",
+      "summary": "Teach models to see, read and reason across images, depth and text. Build real multimodal pipelines hands-on in a single day.",
+      "metaChips": ["8 hours", "Technical, Intermediate", "English"],
+      "isExternal": false,
+      "contributors": [],
+      "detail": {
+        "about": "Humans combine sight, sound and touch to make sense of the world. Modern AI systems do the same by combining cameras, depth sensors, documents and language. In this hands-on workshop, you will build multimodal models in PyTorch, starting from raw sensor data and ending with a working pipeline in which several models cooperate to answer questions about images, documents and video. Each module combines short theory with guided coding.",
+        "learningObjectives": [
+          "How to turn different data types (images, point clouds, text, tabular signals) into neural-network-ready tensors",
+          "Early, late and intermediate fusion, and when to use each",
+          "How contrastive learning aligns images and text in a shared embedding space",
+          "How to connect a vision encoder to a language model with a projection layer",
+          "How to extract text from PDFs and scans using open-source OCR",
+          "How to orchestrate several models and tools into one question-answering pipeline"
+        ],
+        "topicsCovered": "We begin with a robotics example, predicting object positions from camera and depth data, to show how data type shapes model architecture. We then build CLIP-style embeddings and vector search, extend a language model to accept visual input, and finish by chaining models together into a small agentic system.",
+        "outline": [
+          {
+            "title": "1. Data Modalities and Representation",
+            "duration": "1 hr",
+            "description": "Image, point-cloud, text and tabular formats. Normalisation, tokenisation and tensor shaping."
+          },
+          {
+            "title": "2. Fusion Strategies",
+            "duration": "1 hr 30 min",
+            "description": "Build early-fusion and late-fusion models that predict object positions from camera and depth input. Compare accuracy and failure modes."
+          },
+          {
+            "title": "3. Contrastive Learning and Embeddings",
+            "duration": "1 hr 30 min",
+            "description": "Train a CLIP-style image-text model. Build a vector index and run cross-modal search."
+          },
+          {
+            "title": "4. Cross-Modal Projection",
+            "duration": "2 hr",
+            "description": "Add a projection layer so a language model can accept image features. Process PDFs and scanned pages with open-source OCR."
+          },
+          {
+            "title": "5. Model Orchestration",
+            "duration": "1 hr 30 min",
+            "description": "Build a pipeline that retrieves relevant video frames or documents and passes them to a model to answer user queries. Routing, tool use and error handling."
+          },
+          {
+            "title": "6. Capstone Assessment",
+            "duration": "30 min",
+            "description": "Adapt a pre-trained model to accept a new data type using projection."
+          }
+        ],
+        "courseDetails": {
+          "duration": "8 hours",
+          "subject": "Generative AI / Multimodal Learning",
+          "language": "English",
+          "level": "Technical, Intermediate",
+          "format": "In-person / Online",
+          "dateVenue": "To be announced",
+          "price": "Contact us for pricing",
+          "priceHref": "/community/#host-a-workshop"
+        },
+        "prerequisites": "Basic understanding of deep learning concepts. Familiarity with a framework such as PyTorch, TensorFlow or Keras (this workshop uses PyTorch).",
+        "tools": "PyTorch, CLIP-style models, FAISS (or similar vector index), open-source OCR (e.g. Tesseract or docTR), Hugging Face Transformers",
+        "certificate": "Certificate of completion from Human Archive",
+        "certificateNote": "Certificate of completion from Human Archive",
+        "milestones": [
+          {
+            "title": "Milestone 1: Sensor & Tensor Pipeline",
+            "description": "Submit a pre-processed multimodal dataset loader and fusion baseline."
+          },
+          {
+            "title": "Milestone 2: Cross-Modal Retrieval",
+            "description": "Build and evaluate a vector-indexed image/text retrieval script."
+          }
+        ],
+        "graduationProject": {
+          "title": "Multimodal Agentic QA System To be announced",
+          "description": "Design and submit an end-to-end multimodal pipeline combining vision, depth, or OCR with tool-using reasoning.",
+          "evaluationCriteria": [
+            "Accuracy and failure-mode analysis",
+            "Clean, reproducible PyTorch code"
+          ]
+        },
+        "registerLabel": "Apply / Register",
+        "registerHref": "/community/#host-a-workshop"
+      }
+    },
+    {
+      "slug": "simulation-first-robotics-ros2-gazebo",
+      "type": "Workshop",
+      "title": "Simulation-First Robotics: ROS 2, Gazebo and Synthetic Data",
+      "summary": "Build, simulate and test a robot entirely in software, then generate the training data to make it smarter.",
+      "metaChips": ["8 hours", "Technical, Intermediate", "English"],
+      "isExternal": false,
+      "contributors": [],
+      "detail": {
+        "about": "Robots are increasingly designed, tested and trained in simulation before they touch the real world. This full-day workshop is for engineering students, applied researchers and robotics teams who want to build a simulation-first workflow. You will model a robot, place it in a virtual environment, control it with ROS 2, make it navigate and manipulate objects, and generate synthetic data for training perception and learning models.",
+        "learningObjectives": [
+          "How to describe a robot with URDF/Xacro and import CAD-derived models",
+          "How to build simulated worlds and test a robot in Gazebo",
+          "How to connect ROS 2 for real-time control and software-in-the-loop testing",
+          "How to map, localise and navigate autonomously with Nav2",
+          "How to plan pick-and-place motions with MoveIt 2",
+          "How to generate and augment synthetic data using domain randomisation, and why simulation-to-reality transfer is hard"
+        ],
+        "topicsCovered": "Robot modelling and simulation worlds; ROS 2 workspace setup; mapping and autonomous navigation; manipulation and grasp planning; teleoperated demonstration collection; synthetic data generation and augmentation; and an introduction to sim-to-real transfer.",
+        "outline": [
+          {
+            "title": "Welcome and Setup",
+            "duration": "15 min",
+            "description": "Introductions, environment check, workspace setup."
+          },
+          {
+            "title": "Robot Modelling and Simulation",
+            "duration": "1 hr 45 min",
+            "description": "Robot building blocks in URDF/Xacro. Importing CAD-derived models. Assembling robots and environments in Gazebo."
+          },
+          {
+            "title": "Software-in-the-Loop with ROS 2",
+            "duration": "2 hr",
+            "description": "Nodes, topics and launch files. Connecting ROS 2 to the simulator. Creating occupancy maps. Autonomous navigation with Nav2."
+          },
+          {
+            "title": "Break",
+            "duration": "30-60 min",
+            "description": "Mid-session break."
+          },
+          {
+            "title": "Perception and Manipulation",
+            "duration": "1 hr 15 min",
+            "description": "Camera and depth pipelines. Grasp planning and pick-and-place with MoveIt 2."
+          },
+          {
+            "title": "Synthetic Data and Sim-to-Real",
+            "duration": "1 hr 30 min",
+            "description": "Collecting demonstrations via teleoperation. Domain randomisation and data augmentation. Training a simple policy or perception model on synthetic data."
+          },
+          {
+            "title": "Final Review and Assessment",
+            "duration": "30 min",
+            "description": "Key takeaways, Q&A and a short practical assessment."
+          }
+        ],
+        "courseDetails": {
+          "duration": "8 hours",
+          "level": "Technical, Intermediate",
+          "subject": "Robotics and Simulation",
+          "language": "English",
+          "format": "To be announced",
+          "dateVenue": "To be announced",
+          "price": "Contact us for pricing",
+          "priceHref": "/community/#host-a-workshop"
+        },
+        "prerequisites": "Python programming experience. Basic familiarity with ROS 2. Comfort with 3D or CAD workflows. Exposure to robotics or simulation concepts.",
+        "tools": "ROS 2, Gazebo, Nav2, MoveIt 2, PyTorch, URDF/Xacro",
+        "certificate": "Certificate of completion from Human Archive",
+        "certificateNote": "Certificate of completion from Human Archive",
+        "milestones": [
+          {
+            "title": "Milestone 1: URDF & Gazebo World",
+            "description": "Package a custom URDF/Xacro robot in a reproducible Gazebo simulation."
+          },
+          {
+            "title": "Milestone 2: ROS 2 & Synthetic Data",
+            "description": "Generate a domain-randomised synthetic dataset from simulation."
+          }
+        ],
+        "graduationProject": {
+          "title": "End-to-End Simulation-First Robot Task To be announced",
+          "description": "Combine Nav2 or MoveIt 2 with a perception or policy trained on synthetic data.",
+          "evaluationCriteria": [
+            "Simulation reliability and repeatability",
+            "Documented ROS 2 workspace"
+          ]
+        },
+        "registerLabel": "Apply / Register",
+        "registerHref": "/community/#host-a-workshop"
+      }
+    }
+  ],
+  "hackathons": [
+    {
+      "slug": "physical-ai-hackathon",
+      "type": "Hackathon",
+      "title": "Physical AI Hackathon: From Simulation to Reality",
+      "summary": "Build AI-driven robotics and IoT solutions, from simulation to a live demo.",
+      "metaChips": [
+        "Team of 2-5",
+        "Prize pool ~Rs 1,00,000",
+        "Finale dates TBA"
+      ],
+      "isExternal": false,
+      "organizer": "Human Archive",
+      "registrationDeadline": "",
+      "detail": {
+        "about": "Human Archive's Physical AI Hackathon challenges student builders to design intelligent systems that perceive, decide, and act in the real world. Teams start by prototyping and validating their algorithms in simulation, then move to real-world hardware and physical demonstrations for the finale.",
+        "prizePool": "Around Rs 1,00,000",
+        "timeline": [
+          {
+            "title": "Round 1: Online Simulation Submission",
+            "duration": "Dates TBA",
+            "description": "Submit your simulation demo, concept note, and code repository for initial review."
+          },
+          {
+            "title": "Shortlisting",
+            "duration": "Dates TBA",
+            "description": "Human Archive reviewers evaluate Round 1 entries and announce shortlisted finalist teams."
+          },
+          {
+            "title": "Grand Finale",
+            "duration": "Dates TBA",
+            "description": "Finalist teams present physical prototypes and live demonstrations. Venue and format: To be announced."
+          }
+        ],
+        "tracks": [
+          "IoT in Agriculture",
+          "Warehouse Automation",
+          "AI for Sustainability / Green Tech",
+          "AI in Water Management",
+          "Disaster Management (Robotics + AI)",
+          "Robot-Assisted Manufacturing",
+          "AI / IoT in Healthcare"
+        ],
+        "submissionRequirements": [
+          "Demo video (maximum 5 minutes) showing the solution working in simulation",
+          "A 2 to 3 page concept note covering the problem, architecture, and expected impact",
+          "Link to your code repository",
+          "Team details and chosen problem track",
+          "Technology Readiness Level (TRL) requirement"
+        ],
+        "eligibility": [
+          "Undergraduate students from any recognised institution and discipline",
+          "Teams of 2 to 5 members"
+        ],
+        "courseDetails": {
+          "teamSize": "2 to 5",
+          "eligibilitySummary": "Undergraduate students from any recognised institution and discipline",
+          "mode": "To be announced",
+          "deadlineLabel": "Dates TBA",
+          "contact": "team@humanarchive.ai"
+        },
+        "registerLabel": "Register",
+        "registerHref": "#register-form"
+      }
+    }
+  ],
+  "internships": [
+    {
+      "slug": "robotics-data-ai-internship-bengaluru",
+      "type": "Internship",
+      "title": "Robotics Data & AI Internship at Human Archive (Bengaluru, India)",
+      "summary": "Work on real data and AI problems with the Human Archive team in Bengaluru. Flexible duration, hands-on projects, and direct impact.",
+      "metaChips": [
+        "Bengaluru, India",
+        "Onsite / Hybrid",
+        "3 to 12 months"
+      ],
+      "isExternal": false,
+      "location": "Bengaluru, India",
+      "workMode": "Onsite / Hybrid",
+      "employmentTypes": ["Internship"],
+      "durationRange": "3 to 12 months",
+      "postedDate": "2026-11-26",
+      "postedDateLabel": "Rolling",
+      "expiryDate": "2027-01-31T23:59:00+05:30",
+      "expiryDateLabel": "Rolling",
+      "compensation": "",
+      "opportunitySummary": "Join Human Archive's Bengaluru office to work directly on production data and AI engineering projects alongside the core team.\n\nDurations are flexible (3 to 12 months) and project scope is shaped around each intern's interests and strengths.",
+      "aboutCompany": "Human Archive is building the global data and evaluation infrastructure for Physical AI—connecting real-world human motion, sensor capture, and robotics engineering.",
+      "projectAreas": [
+        {
+          "title": "Data Collection Systems",
+          "description": "Building scalable ways to collect diverse, high-quality real-world data."
+        },
+        {
+          "title": "Data Quality and Annotation",
+          "description": "Designing checks and tooling that keep datasets accurate and consistent."
+        },
+        {
+          "title": "Machine Learning and Evaluation",
+          "description": "Training and testing models on the collected data and measuring how well they work."
+        },
+        {
+          "title": "Tooling and Platform",
+          "description": "Building internal tools and dashboards that help data collectors and teams work faster."
+        },
+        {
+          "title": "Campus Partnerships and Operations",
+          "description": "Working with the Founders Office to grow the student organisation network across India."
+        }
+      ],
+      "projectAreasNote": "Projects may span more than one area. Scope is shaped with you based on your interests, background and the team's needs.",
+      "candidateProfile": {
+        "eligibleYears": [
+          "2nd year to final year, Master's, and PhD students"
+        ],
+        "preferredBackgrounds": [
+          "Computer Science, Electronics, Robotics, Data Science, Mechanical, Design, and related fields"
+        ],
+        "preferredSkills": "Prior experience helps, but we value problem-solving ability, quick learning and a self-driven, curious mindset most."
+      },
+      "requirements": [
+        "Able to work from Bengaluru for the internship period",
+        "Minimum 3 months commitment",
+        "Strong fundamentals in Python, C++, or robotics/ML projects"
+      ],
+      "howToApply": {
+        "steps": [
+          {
+            "title": "1. Submit your application",
+            "duration": "Step 01",
+            "description": "Submit your application through the form."
+          },
+          {
+            "title": "2. Shortlisting and team conversation",
+            "duration": "Step 02",
+            "description": "Shortlisting and a short conversation with the team."
+          },
+          {
+            "title": "3. Offer and onboarding",
+            "duration": "Step 03",
+            "description": "Offer, start date alignment, and onboarding with the Bengaluru team."
+          }
+        ],
+        "applyUrl": "/community/#host-a-workshop",
+        "deadlineNote": "Applications are reviewed on a rolling basis."
+      },
+      "perks": [],
+      "detail": {
+        "registerLabel": "Apply now",
+        "registerHref": "/community/#host-a-workshop"
+      }
+    }
+  ]
+}

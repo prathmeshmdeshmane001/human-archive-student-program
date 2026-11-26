@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opening Details — Human Archive Student Program</title>
+  <meta name="description" content="Detailed curriculum, prerequisites, and registration details for Human Archive student opportunities.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/styles/cursor.css">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="ha-header">
+    <div class="ha-header-inner">
+      <a class="ha-logo" href="/index.html" aria-label="Human Archive — Student Program">
+        <span class="ha-logo-mark" aria-hidden="true"></span>
+        <span>Human Archive</span>
+      </a>
+
+      <nav class="ha-nav" id="ha-nav" aria-label="Primary">
+        <a class="ha-nav-link" href="/index.html#program">Program</a>
+        <a class="ha-nav-link is-active" href="/openings/" aria-current="page">Opportunities</a>
+        <a class="ha-nav-link" href="/blog/">Blog</a>
+        <a class="ha-nav-link" href="/openings/#openings-faq">FAQ</a>
+        <a class="ha-nav-link" href="/community/">Join the Community</a>
+        <a class="ha-btn ha-btn--primary ha-btn--sm" data-primary-cta href="/openings/">Register for Programmes</a>
+      </nav>
+
+      <button class="ha-menu-toggle" id="ha-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="ha-nav">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container doc" id="detail-root">
+    <!-- Populated dynamically from /data/openings.json via scripts/openings.js -->
+    <p class="eyebrow">Loading opening details...</p>
+  </main>
+
+  <!-- Footer -->
+  <footer class="ha-footer">
+    <div class="ha-footer-inner">
+      <p class="ha-footer-links">
+        <a href="https://www.humanarchive.ai/privacy.html">Privacy</a> &middot;
+        <a href="https://www.humanarchive.ai/terms.html">Terms</a> &middot;
+        <a href="https://www.humanarchive.ai/rules.html">Rules</a> &middot;
+        <a href="https://www.humanarchive.ai/voice-rules.html">Voice Rules</a> &middot;
+        <a href="https://www.humanarchive.ai/help.html">Help</a> &middot;
+        <a href="https://x.com/babugi28">x.com</a> &middot;
+        <a href="mailto:team@humanarchive.ai">team@humanarchive.ai</a>
+      </p>
+      <p class="ha-footer-copy">&copy; 2026 Human Archive</p>
+    </div>
+  </footer>
+
+  <script src="/scripts/main.js"></script>
+  <script src="/scripts/openings.js"></script>
+</body>
+</html>
